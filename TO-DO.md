@@ -1,4 +1,4 @@
-## April
+**April**
 - Better task-management - Look at 'Trello' (TitanPad...)
 - Create GitHub/bitBucket because reason
 - Open/create the gamemode on Steam Workshop
