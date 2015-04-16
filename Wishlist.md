@@ -1,4 +1,4 @@
-CATEGORIES OF INDIVIDUALS
+**CATEGORIES OF INDIVIDUALS**
 
 - Government
  - Administrator (Mayor) - 1 Position
@@ -7,32 +7,33 @@ CATEGORIES OF INDIVIDUALS
  - Civil Protection      - 4 Positions
  - Medical Personnel     - 1-2 Positions
 
-  ANTI-GUBERNENT!
-    Rebels                   - 5? Positions
-    Black Market Contractor? - 1-2 Positions
+- Anti-Government
+ - Rebels                   - 5? Positions
+ - Black Market Contractor? - 1-2 Positions
     
-  Civilian (Neutral)
-    Merchant - 3-4 Positions
-    Chef/Cook/Foodsomething  - 1-2 Positions
-    Citizen - Resterende Positions
+- Civilian (Neutral)
+ - Merchant - 3-4 Positions
+ - Chef/Cook/Barkeeper - 1-2 Positions
+ - Citizen
 
 
-ITEMS:
-  Guns
-    Low-tech avalibel through black market (SKS, Mosin, AK etc basic slav shit)
-    High-tech available to Combine (AR2, hightech stuff modified from HL2)
-    Low-tech < High-tech damage, recoil, range, rpm etc
+**ITEMS**
+
+- Guns
+ - Low-tech avalibel through black market (SKS, Mosin, AK etc basic slav shit)
+ - High-tech available to Combine (AR2, hightech stuff modified from HL2)
+ - Low-tech < High-tech damage, recoil, range, rpm etc
     
-  Melee weapons
-    Short ranged and long range
+- Melee weapons
+ - Short ranged and long range
     
-  Medicine
-    Low-tech available for hand-purchase (bandages)
-    Cognitive boosters (increased accuracy for a limited time)
+- Medicine
+ - Low-tech available for hand-purchase (bandages)
+ - Cognitive boosters (increased accuracy for a limited time)
     
-  Currency
-    Coupons act as a form of currency
-    ??? Rations, which contain Coupons, are free but are only distributed once a day within a certain timeframe 
+- Currency
+ - Coupons act as a form of currency
+ - ??? Rations, which contain Coupons, are free but are only distributed once a day within a certain timeframe 
     If you dont show you wont get any food
     Coupons distributed through rations at a designated location
     Civilian given low quality rations (a slight upgrade from junk food)
