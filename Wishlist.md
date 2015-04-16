@@ -1,11 +1,11 @@
-CATAGORIES OF INDIVIDUALS
+CATEGORIES OF INDIVIDUALS
 
-- GUBERNENT!
+- Government
  - Administrator (Mayor) - 1 Position
-    Overseer              - 1 Position
-    Combine Officer       - 1 Position
-    Civil Protection      - 4 Positions
-    Medical Personnel     - 1-2 Positions
+ - Overseer              - 1 Position
+ - Combine Officer       - 1 Position
+ - Civil Protection      - 4 Positions
+ - Medical Personnel     - 1-2 Positions
 
   ANTI-GUBERNENT!
     Rebels                   - 5? Positions
