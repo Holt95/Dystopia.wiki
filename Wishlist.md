@@ -1,7 +1,7 @@
 CATAGORIES OF INDIVIDUALS
 
-  GUBERNENT!
-    Administrator (Mayor) - 1 Position
+- GUBERNENT!
+-- Administrator (Mayor) - 1 Position
     Overseer              - 1 Position
     Combine Officer       - 1 Position
     Civil Protection      - 4 Positions
