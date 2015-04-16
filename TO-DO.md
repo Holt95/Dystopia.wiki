@@ -5,6 +5,7 @@
 - Learn how to netcode :(
 - Required - Slowly die from boredom and University workload, preventing you from doing any kind of free time project. 
 - Implement fun
+
 Done
 - Better task-management - Look at 'Trello' (TitanPad...)
 - Create GitHub/bitBucket because reason
