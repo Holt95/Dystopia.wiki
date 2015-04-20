@@ -5,9 +5,9 @@ To be done
 - Create basis for playerclass
 - (GUI) Create menu for playerclass
  - Design
-  - Make logos
-  - Find/create graphical assets 
-  - Create structure
+   - Make logos
+   - Find/create graphical assets 
+   - Create structure
  - Implement
 - Pull in some simple plugins/features from DarkRP/HL2RP
 - Start diving into Lua programming.
