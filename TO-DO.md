@@ -1,18 +1,18 @@
 **April**
 
 To be done
-- [WAIT]~~Open/create the gamemode on Steam Workshop~~
+- [Wait] ~~Open/create the gamemode on Steam Workshop~~
 - Create CoI (Categories of Individuals) menu
  - Design
  - Implement
 - Pull in some simple plugins/features from DarkRP/HL2RP
 - Start diving into Lua programming.
-- Learn how to netcode :(
-- Required - Slowly die from boredom and University workload, preventing you from doing any kind of free time project. 
+- Learn how to netcode
+- [Required] Slowly die from boredom and University workload, preventing you from doing any kind of free time project. 
 - Implement fun
 
 In process
-
+- 
 
 Done
 - Better task-management - Look at 'Trello' (TitanPad...)
