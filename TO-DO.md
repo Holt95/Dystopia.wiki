@@ -12,7 +12,6 @@ To be done
 - Implement fun
 
 In process
-- 
 
 Done
 - Better task-management - Look at 'Trello' (TitanPad...)
