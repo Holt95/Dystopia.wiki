@@ -100,20 +100,15 @@
    - Certian food heightens it for a time
    - Energy drinks give a temprary boost, but gives a small debuff for X amount of time before it wears off
 
-  HUD
-  Shitty stupid retarded name system so you have to possibly break your fucking fingers pressing a retarded fuckin idiot button every time you want incompetent retards to know your stupid fuckin name
-    
-    Players have the option to add a description of their character
+- HUD
+ - Shitty stupid retarded name system so you have to possibly break your fucking fingers pressing a retarded fuckin idiot button every time you want incompetent retards to know your stupid fuckin name
+ - Players have the option to add a description of their character
+ - No health bar - Health indicated by saturation
+ - No ammo count on your weapon - Keep track of that shit
+ - Small OOC menu/MOTD
+ - Hunger/Stamina Indicated by sounds
 
-  No health bar - Health indicated by saturation
-
-  No ammo count on your weapon - Keep track of that shit
-
-  Small OOC menu/MOTD
-
-  Hunger/Stamina Indicated by sounds
-
-  Combine
+- Combine
    - Have actual health indication due to visor
    - Scanlines making it slightly harder to view things at a distance
    - Black shadows around the corners of the screen
@@ -121,11 +116,11 @@
    - Heavy footsteps when running due to equipment (for maximum OH SHIT ITS THE FUZZ moments)
    - Indicator of the current loyalty of a person is shown if close enough
 
-  Menu for current stats of hunger etc.
+- Menu for current stats of hunger etc.
 
-  Character Creation
+- Character Creation
 
-  Trait system
+- Trait system
    - A benefit with a drawback. Examples:
    - Fast Runner - Runs faster than normal, but cannot run for long
    - Steady Shot - Better accuracy but slower fire rate
@@ -133,11 +128,11 @@
    - Vitality - Higher maxhealth, but lower stamina
    - Endurance - More stamina, but less maxhealth
 
-  Persistence
+- Persistence
    - Items stay where they are dropped for 24 hours
    - Lootable Bodies!
    - Inventory is saved - Even guns equipped
    - Position where you log out is saved
    - ??? current job saved as well - depends of how realistic we are going. This also brings up stuff as whitelist for jobs etc
 
-    Voice chat in vicinity, muffled through doors, blocked by walls
+- Voice chat in vicinity, muffled through doors, blocked by walls
