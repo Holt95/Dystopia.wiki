@@ -2,7 +2,8 @@
 
 To be done
 - [Wait] ~~Open/create the gamemode on Steam Workshop~~
-- Create CoI (Categories of Individuals) menu
+- Create basis for playerclass
+- (GUI) Create CoI (Categories of Individuals) menu
  - Design
  - Implement
 - Pull in some simple plugins/features from DarkRP/HL2RP
