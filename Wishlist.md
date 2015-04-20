@@ -39,28 +39,28 @@
  - Civilian given low quality rations (a slight upgrade from junk food)
  - Cumboones given higher quality rations (possibly containing benefits)
 
-  Outfits
+- Outfits
    - Uniforms (workers, combine etc.)
    - Formel clothing and "poor mans" clothing
 
-  Food and Drinks
+- Food and Drinks
     - Apart from rations (grey goo) there is a variety of rare foods and drinks, expired long ago, but still sold for high prices.
 
-  General equipment
+- General equipment
     - Flashlights
     - Backpacks (decrease weight of items)
 
-  Tech/Science stuff?
+- Tech/Science stuff?
     - Radios (radios needed to communicate through voicechat over distances (or chat))
     - Gasmasks
 
-  Keys that indicate ownership and allows for opening specific doors
+- Keys that indicate ownership and allows for opening specific doors
     - Possibly ID cards to prove citizenship (could be combined with keys) 
 
 
-GAME-MECHANIC
+**GAME-MECHANIC**
 
-  Damage System
+- Damage System
    - Damage multipliers for diffrent body parts
    - Shot in the head is a kill
    - Shot in the arms give a chance of dropping weapon
