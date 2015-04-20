@@ -3,8 +3,11 @@
 To be done
 - [Wait] ~~Open/create the gamemode on Steam Workshop~~
 - Create basis for playerclass
-- (GUI) Create CoI (Categories of Individuals) menu
+- (GUI) Create menu for playerclass
  - Design
+  - Make logos
+  - Find/create graphical assets 
+  - Create structure
  - Implement
 - Pull in some simple plugins/features from DarkRP/HL2RP
 - Start diving into Lua programming.
