@@ -18,6 +18,6 @@ To be done
 In process
 
 Done
-- Better task-management - Look at 'Trello' (TitanPad...)
-- Create GitHub/bitBucket because reason
+- ~~Better task-management - Look at 'Trello' (TitanPad...)~~
+- ~~Create GitHub/bitBucket because reason~~
 
