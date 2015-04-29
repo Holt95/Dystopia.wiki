@@ -2,7 +2,7 @@
 
 To be done
 - [Wait] ~~Open/create the gamemode on Steam Workshop~~
-- Create basis for playerclass
+- ~~Create basis for playerclass~~
 - (GUI) Create menu for playerclass
  - Design
    - Make logos
