@@ -4,7 +4,7 @@ A: This is a gamemode for Garry's Mod
 
 **Q: What makes this different from other role-playing gamemodes?**
 
-A: While it does have some similarities from DarRP and HL2RP, it isn't the same thing. This gamemode is intended to be much more focused on barebones roleplaying.
+A: While it does have some similarities from DarKRP and HL2RP, it strives to be a middle ground between the two, combining hardcore role-playing with the light hearted nature of DarkRP.
 
 **Q: Doesn't a FAQ require someone to actually ask these questions?**
 
