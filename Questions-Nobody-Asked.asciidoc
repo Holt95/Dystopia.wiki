@@ -1,10 +1,10 @@
 **Q: What is this?**
 
-A: This is a gamemode for Garry's Mod
+A: This is a gamemode for Garry's Mod.
 
 **Q: What makes this different from other role-playing gamemodes?**
 
-A: While it does have some similarities from DarKRP and HL2RP, it strives to be a middle ground between the two, combining hardcore role-playing with the light hearted nature of DarkRP.
+A: While it does draw some similarities from DarKRP and HL2RP, it strives to be a middle ground between the two, combining hardcore role-playing with the light hearted nature of DarkRP.
 
 **Q: Doesn't a FAQ require someone to actually ask these questions?**
 
